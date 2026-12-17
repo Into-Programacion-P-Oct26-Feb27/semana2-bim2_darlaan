@@ -32,7 +32,7 @@ public class Ejemplo091 {
         
         for (int i = 0; i < promedios.length; i++) { // estudiantes.length 
             mensajeFinal = String.format("%sEstudiante:%s - promedio: %.4f\n"
-                    + "Carrera: %s\nCiclo: %s", 
+                    + "Carrera: %s\nCiclo: %s\n\n", 
                     mensajeFinal,
                     estudiantes[i].toUpperCase(),
                     promedios[i], carreras[i].toUpperCase(), ciclo[i].toUpperCase());
